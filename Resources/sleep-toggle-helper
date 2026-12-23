@@ -1,4 +1,5 @@
-#!/bin/zsh
+#!/bin/zsh -f
+# -f は利用者の ~/.zshenv などを読まないため。管理者権限で動くので、利用者が書き換えられるファイルを実行しない
 
 set -euo pipefail
 
